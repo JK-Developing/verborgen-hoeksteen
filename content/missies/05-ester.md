@@ -34,7 +34,7 @@ Ester ging naar de koning, en hij stak zijn **gouden scepter** naar haar uit: ze
 Het plan van Haman mislukte, en Gods volk werd gered. Nog steeds vieren Joden elk jaar het **Poerimfeest**.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 **Lees zelf**: Ester 3:1–7, Ester 4:10–17, Ester 5:1–8 en Ester 7:1–6. Verdeel de stukken over het team.
 
 Opvallend: in het boek Ester wordt de naam van God niet één keer genoemd. Zie jij toch waar God aan het werk is?
@@ -50,7 +50,7 @@ Ester maakte feestmalen klaar voor de koning en Haman. Pas bij het laatste feest
 **Doe-moment:** Dek samen met je team een tafel na: wie zet de borden neer, wie de bekers? Doe het zo stil als je kunt, het is een geheim!
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Lees **Ester 5:4–8** en **Ester 7:1–3**.
 
 Hoeveel feestmalen gaf Ester voor de koning en Haman, voordat ze vertelde wat Haman van plan was? Dat getal is de code.
@@ -68,7 +68,7 @@ Ester vroeg alle Joden om voor haar te bidden en een paar dagen niet te eten. Te
 {{< plaatje uitleg="Drie keer biddende handen naast lege borden" >}}🙏🍽️ &nbsp;&nbsp; 🙏🍽️ &nbsp;&nbsp; 🙏🍽️{{< /plaatje >}}
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Mordechai verstopte het antwoord met een truc: **streep elke X door**.
 
 {{< code >}}D X R X I X E / D X A X G X E X N{{< /code >}}
@@ -88,7 +88,7 @@ Zoek de letters **P**, **U** en **R** in deze rij, en typ ze in de goede volgord
 {{< code >}}K P A U S R{{< /code >}}
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Lees **Ester 3:7** en **Ester 9:24–26**. Hoe heette het lot dat Haman wierp? Het antwoord in geheimschrift (**A = 1, B = 2** ...):
 
 {{< code >}}16 21 18{{< /code >}}
@@ -108,7 +108,7 @@ Typ het woord in het slot. *Weet je ook naar welk feest dit woord vernoemd is?*
 **Praat samen**
 
 - 🟢 Ester was bang, maar ze ging toch naar de koning. Wat deed ze eerst?
-- 🔴 God wordt in het boek Ester nergens genoemd. Waar zie je toch dat God zorgde voor zijn volk?
+- 🔵 God wordt in het boek Ester nergens genoemd. Waar zie je toch dat God zorgde voor zijn volk?
 
 **🙏 Bid voor de vervolgde kerk**
 

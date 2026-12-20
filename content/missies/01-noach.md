@@ -34,7 +34,7 @@ Toen begon het te regenen. Dagen en nachten lang! Het water steeg tot boven de b
 Na lange tijd liet Noach een duif vliegen. Die kwam terug met een **olijfblaadje** in haar snavel! Het water zakte. Toen ze uit de ark mochten, zette God een **regenboog** in de wolken. God beloofde: "Nooit meer zo'n grote vloed over de hele aarde."
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 **Lees zelf** in je Bijbel: Genesis 6:9–22, Genesis 7:1–16 en Genesis 8:1–12. Verdeel de stukken: iedereen leest een paar verzen hardop.
 
 Onthoud goed: **wie** er in de ark gingen, **hoe lang** het regende en **wat** Noach liet uitvliegen. Dat heb je nodig voor de sloten!
@@ -50,7 +50,7 @@ In de ark zitten veel dieren, maar ook **mensen**. Tel alleen de mensen! Wijs ze
 Hoeveel mensen tel je? Dat getal is de code.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Zoek **Genesis 7:13** op. Schrijf alle mensen op die in de ark gingen.
 
 - Noach en zijn ……
@@ -72,7 +72,7 @@ Het regende heel lang. Elke druppel is één dag. Tel de druppels per rij: elke 
 **Doe-moment:** Maak samen het geluid van regen! Wrijf je handen, tik met je vingers, klap op je benen... en dan weer zachter tot het stil is.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Broeder Hoeksteen schreef het antwoord in geheimschrift. Elke letter is een getal: **A = 1, B = 2, C = 3** en zo verder.
 
 {{< code >}}22 5 5 18 20 9 7{{< /code >}}
@@ -96,7 +96,7 @@ Noach liet een duif uitvliegen om te kijken of het water al weg was. Kijk naar d
 **Hoe vaak vloog de duif weg?** Doe het na: fladder met je armen voor elke keer dat de duif vloog.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Lees **Genesis 8:6–12**. Zet deze gebeurtenissen in de goede volgorde:
 
 - A. De duif komt terug met een olijfblad.
@@ -119,7 +119,7 @@ Hoe vaak liet Noach **de duif** uitvliegen? Let op: de raaf telt niet mee! Dat g
 **Praat samen**
 
 - 🟢 Wat beloofde God toen hij de regenboog liet zien?
-- 🔴 Noach werd uitgelachen, maar hij bleef doen wat God zei. Wanneer is het voor jou moeilijk om anders te zijn dan anderen?
+- 🔵 Noach werd uitgelachen, maar hij bleef doen wat God zei. Wanneer is het voor jou moeilijk om anders te zijn dan anderen?
 
 **🙏 Bid voor de vervolgde kerk**
 

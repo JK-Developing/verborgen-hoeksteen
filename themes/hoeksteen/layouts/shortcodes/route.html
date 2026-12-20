@@ -1,7 +1,7 @@
-{{- /* Gebruik: {{% route groen %}} ... {{% /route %}} of {{% route rood %}} */ -}}
+{{- /* Gebruik: {{% route groen %}} ... {{% /route %}} of {{% route blauw %}} */ -}}
 {{- $k := .Get 0 | default "groen" -}}
 <div class="route route-{{ $k }}">
-<p class="route-label">{{ if eq $k "groen" }}🟢 Groene route · 5–7 jaar{{ else }}🔴 Rode route · 8–11 jaar{{ end }}</p>
+<p class="route-label">{{ if eq $k "groen" }}🟢 Groene route · 5–7 jaar{{ else }}🔵 Blauwe route · 8–11 jaar{{ end }}</p>
 
 {{ .Inner }}
 

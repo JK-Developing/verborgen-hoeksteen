@@ -32,14 +32,12 @@ jobs:
           sudo dpkg -i ${{ runner.temp }}/hugo.deb
       - name: Code ophalen
         uses: actions/checkout@v4
-      - name: Pages instellen
-        id: pages
-        uses: actions/configure-pages@v5
       - name: Site bouwen
         env:
           HUGO_ENVIRONMENT: production
-        run: |
-          hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        run: hugo --gc --minify
+      - name: Pages instellen
+        uses: actions/configure-pages@v5
       - name: Resultaat uploaden
         uses: actions/upload-pages-artifact@v3
         with:

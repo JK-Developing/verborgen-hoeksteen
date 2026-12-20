@@ -34,7 +34,7 @@ Opeens was er een fel licht in de cel. Een **engel** tikte Petrus aan: "Sta snel
 Petrus ging naar het huis waar de gemeente bad. Hij klopte op de deur. Een meisje, **Rhode**, kwam kijken. Ze herkende zijn stem en was zo blij dat ze vergat de deur open te doen! Ze rende naar binnen: "Petrus staat voor de deur!" "Je bent gek," zeiden ze. Maar Petrus bleef kloppen. Toen ze opendeden, waren ze stomverbaasd. God had hun gebed verhoord!
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 **Lees zelf: Handelingen 12:1–17.** Lees het als een hoorspel: één verteller, één Petrus, één engel, één Rhode, en de rest is de biddende gemeente.
 
 Let goed op: hoeveel soldaten, hoeveel kettingen, en wie deed de deur (niet) open?
@@ -50,7 +50,7 @@ Herodes zette veel soldaten bij Petrus. Ze stonden in **4 groepjes**. Tel ze all
 **Doe-moment:** Speel het na! Eén kind is Petrus en gaat "slapen". De anderen zijn wachters. De leiding is de engel en tikt Petrus aan. Lukt het Petrus om langs de wachters te sluipen zonder dat iemand iets hoort?
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Lees **Handelingen 12:4**. Petrus werd bewaakt door **vier groepen**, en in elke groep zaten **vier soldaten**.
 
 Hoeveel soldaten waren er in totaal? Dat getal is de code.
@@ -70,7 +70,7 @@ Petrus sliep tussen twee soldaten. Kijk naar het plaatje. Hoeveel kettingen zie 
 Hoeveel kettingen vielen er van Petrus' handen af toen de engel kwam?
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 De cipier heeft dit achterstevoren opgeschreven:
 
 {{< code >}}N E G N I T T E K / E E W T{{< /code >}}
@@ -90,7 +90,7 @@ Petrus klopte op de deur. Een meisje kwam kijken, maar ze vergat open te doen! D
 Haar naam begint met een **R** en eindigt met een **E**: **R H O D E**. Typ haar naam samen met de leiding in het slot.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Lees **Handelingen 12:12–16**.
 
 1. In wiens huis was de gemeente aan het bidden?
@@ -112,7 +112,7 @@ De naam van het meisje is de code.
 **Praat samen**
 
 - 🟢 Wat deed de gemeente toen Petrus gevangen zat? En wat deed God?
-- 🔴 De gemeente bad voor Petrus, maar geloofde Rhode toch niet. Herken je dat: bidden, maar niet echt verwachten dat God antwoordt?
+- 🔵 De gemeente bad voor Petrus, maar geloofde Rhode toch niet. Herken je dat: bidden, maar niet echt verwachten dat God antwoordt?
 
 **🙏 Bid voor de vervolgde kerk**
 

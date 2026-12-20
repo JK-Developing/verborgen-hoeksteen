@@ -34,7 +34,7 @@ Daniël werd in de kuil met leeuwen gegooid. De hele nacht kon de koning niet sl
 En Daniël riep: "Ja! God heeft zijn engel gestuurd. Die heeft de bek van de leeuwen dichtgedaan!" Daniël had **geen enkel schrammetje**. Toen zei de koning tegen iedereen in zijn land: "Eer de God van Daniël, want hij is de levende God!"
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 **Lees zelf** het hele hoofdstuk **Daniël 6**. Lees om de beurt een stukje hardop.
 
 *Let op: in sommige Bijbels beginnen de versnummers van Daniël 6 één nummer anders. Dat is niet erg: zoek dan één vers verder of terug.*
@@ -52,7 +52,7 @@ Daniël bad elke dag. Kijk naar de plaatjes: 's morgens, 's middags en 's avonds
 Hoe vaak per dag bad Daniël? Dat getal is de code.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Zoek in **Daniël 6** het vers waarin Daniël na de nieuwe wet naar huis gaat (vers 10 of 11).
 
 - Welke kant keken zijn ramen op? Naar J………
@@ -74,7 +74,7 @@ De wet gold een hele maand. Op deze kalender is elk vakje één dag. Tel de vakj
 Hoeveel dagen zijn dat samen?
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 In het oude Babel en Perzië schreven ze geen cijfers zoals wij. Broeder Hoeksteen gebruikt **Romeinse cijfers**: I = 1, V = 5, X = 10.
 
 > De wet gold **XXX** dagen.
@@ -96,7 +96,7 @@ Daniël zat een hele nacht bij de leeuwen. Toen hij eruit kwam, keek de koning h
 Het getal van het aantal wondjes is de code.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Lees **Daniël 6:19–24** (of 6:20–25).
 
 1. Wie stuurde God naar de leeuwenkuil?
@@ -118,7 +118,7 @@ Hoeveel verwondingen had Daniël? Dat getal is de code.
 **Praat samen**
 
 - 🟢 Daniël bleef bidden, ook toen het verboden was. Wanneer bid jij?
-- 🔴 Daniël had ook stiekem met zijn raam dicht kunnen bidden. Waarom deed hij dat volgens jou niet?
+- 🔵 Daniël had ook stiekem met zijn raam dicht kunnen bidden. Waarom deed hij dat volgens jou niet?
 
 **🙏 Bid voor de vervolgde kerk**
 

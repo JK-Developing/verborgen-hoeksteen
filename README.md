@@ -2,7 +2,7 @@
 
 Bijbelse escape-missies voor de kinderclub van **De Hoeksteen** (CGK Maarssen), voor kinderen van 5 tot en met 11 jaar.
 
-De kinderen spelen een geheime huiskerk in een land waar de Bijbel verboden is. Per missie kraken ze drie sloten en een kist rond een bijbelverhaal. Elke missie duurt ongeveer 45 minuten en heeft een groene route (5–7 jaar) en een rode route (8–11 jaar).
+De kinderen spelen een geheime huiskerk in een land waar de Bijbel verboden is. Per missie kraken ze drie sloten en een kist rond een bijbelverhaal. Elke missie duurt ongeveer 45 minuten en heeft een groene route (5–7 jaar) en een blauwe route (8–11 jaar).
 
 **Website:** https://jk-developing.github.io/verborgen-hoeksteen/
 
@@ -41,7 +41,7 @@ Open daarna http://localhost:1313/verborgen-hoeksteen/
 Maak een nieuw bestand in `content/missies/` (kijk naar een bestaande missie als voorbeeld). Bruikbare shortcodes:
 
 - `{{% bericht %}} ... {{% /bericht %}}`: geheim bericht op perkament
-- `{{% route groen %}} ... {{% /route %}}` en `{{% route rood %}}`: opdracht per leeftijd
+- `{{% route groen %}} ... {{% /route %}}` en `{{% route blauw %}}`: opdracht per leeftijd
 - `{{< plaatje >}}🐑 🐑{{< /plaatje >}}`: grote emoji om te tellen
 - `{{< code >}}22 5 5 18{{< /code >}}`: geheimschrift in vakjes (`/` = spatie)
 - `{{< slot nr="1" antwoord="8" invoer="numeric" />}}`: slot (meerdere antwoorden met `|`)

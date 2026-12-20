@@ -27,7 +27,7 @@ Lukt het jullie om alle kisten open te krijgen?
 Voor **5 tot 7 jaar**. Tellen, kijken, kiezen en samen puzzelen. De leiding helpt met lezen.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Voor **8 tot 11 jaar**. Zelf opzoeken in de Bijbel, geheimschrift kraken en lastige raadsels oplossen.
 {{% /route %}}
 

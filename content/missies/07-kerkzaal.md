@@ -36,7 +36,7 @@ Toen de tempel klaar was, kwam iedereen bij elkaar voor een groot feest. Salomo 
 Ook wij hebben een kerk, waar we samenkomen om God te dienen. Laten we op speurtocht gaan in **ons** godshuis!
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 **Lees zelf**: 1 Koningen 6:1, 6:7, 6:14 en 6:37–38, en daarna 1 Koningen 8:22–30 (het gebed van Salomo).
 
 Wat vind je bijzonder aan hoe de tempel gebouwd werd? En wat vraagt Salomo aan God in zijn gebed?
@@ -54,7 +54,7 @@ Ga in de kerkzaal staan en kijk **omhoog**. Tel alle **hangende lampen**. Wijs z
 *Tip: begin bij de deur en tel met de klok mee, dan sla je er geen over.*
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Tel alle **hangende lampen** in de kerkzaal. Tel met twee mensen tegelijk, ieder vanaf een andere kant. Komen jullie op hetzelfde getal uit? Zo niet: opnieuw tellen!
 
 *Extra:* lees 1 Koningen 7:49. Hoeveel gouden kandelaars stonden er in de tempel?
@@ -70,7 +70,7 @@ Kijk naar de **stoelen**. Ze hebben verschillende kleuren stof op de zitting. Ho
 Schrijf of teken elke nieuwe kleur die je ziet. Let op: dezelfde kleur tel je maar één keer!
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Onderzoek de **stoelbekleding** in de hele kerkzaal. Hoeveel **verschillende soorten kleuren** zijn er? Schrijf ze allemaal op.
 
 Kijk ook achterin, bij de zijkanten en voorin. Niet alleen in het midden!
@@ -86,7 +86,7 @@ Dit is de moeilijkste opdracht. Werk goed samen!
 Tel samen met de oudere kinderen of met de leiding **alle stoelen** in de kerkzaal. Jij mag per rij tellen en het getal hardop zeggen. De leiding schrijft het op.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Tel **alle stoelen** in de kerkzaal. Maak een plan:
 
 1. Verdeel de kerkzaal in stukken (links, rechts, voor, achter...).
@@ -114,7 +114,7 @@ Kom je er niet uit? Er staat **één stoel** die moeilijk te vinden is. De **dom
 **Praat samen**
 
 - 🟢 Waar gaan wij naar toe om samen God te dienen? Wat vind jij het fijnst in de kerk?
-- 🔴 Een kerk is meer dan een gebouw. In Verbodia hebben ze geen kerkgebouw, maar wél een gemeente. Wat maakt een groep mensen tot een gemeente?
+- 🔵 Een kerk is meer dan een gebouw. In Verbodia hebben ze geen kerkgebouw, maar wél een gemeente. Wat maakt een groep mensen tot een gemeente?
 
 **🙏 Bid voor de vervolgde kerk**
 

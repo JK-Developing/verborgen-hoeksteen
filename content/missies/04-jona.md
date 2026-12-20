@@ -34,7 +34,7 @@ Nu ging Jona wél naar Ninevé. Hij riep: "Over veertig dagen wordt deze stad ve
 Jona was boos, en hij ging buiten de stad zitten. God liet een plant groeien die hem schaduw gaf. Maar de volgende ochtend stuurde God een **worm**, en de plant verdorde. Toen leerde God Jona dat Hij van álle mensen houdt, ook van de mensen in Ninevé.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 **Lees zelf**: het boek Jona is kort! Verdeel de vier hoofdstukken over het team. Lees in elk geval **Jona 1**, **Jona 2**, **Jona 3:1–5** en **Jona 4:5–11**.
 
 *Let op: bij Jona 1 en 2 verschillen de versnummers per Bijbel een beetje.*
@@ -50,7 +50,7 @@ Jona zat in de buik van de vis. Elke zon ☀️ is een dag, elke maan 🌙 is ee
 **Doe-moment:** Ga allemaal opgerold op de grond liggen, alsof je in de vis zit. Bid samen een kort gebedje, net als Jona.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Broeder Hoeksteen gebruikte een **verschuifcode**: elke letter is één plek in het alfabet **opgeschoven**. Een B betekent dus eigenlijk A, een C betekent B, enzovoort.
 
 {{< code >}}E S J F / E B H F O{{< /code >}}
@@ -68,7 +68,7 @@ Jona riep: "Over zoveel dagen wordt de stad verwoest!" Hier zijn de dagen als vi
 {{< plaatje uitleg="Vier rijen van tien visjes" >}}🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟<br>🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟<br>🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟<br>🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟{{< /plaatje >}}
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Reken de som uit:
 
 > (5 × 10) − (2 × 5) = ?
@@ -88,7 +88,7 @@ Jona zat onder een plant in de schaduw. Maar toen kwam er een klein beestje dat 
 Het was een **W O R M**. Typ die vier letters samen met de leiding in het slot.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Lees **Jona 4:5–8**. Welk dier stuurde God naar de plant? Hier is het antwoord in geheimschrift (**A = 1, B = 2, C = 3** ...):
 
 {{< code >}}23 15 18 13{{< /code >}}
@@ -108,7 +108,7 @@ Typ het **woord** in het slot.
 **Praat samen**
 
 - 🟢 Jona rende weg van God. Liet God hem los?
-- 🔴 Jona vond het niet leuk dat God de mensen van Ninevé spaarde. Wat leert dit verhaal ons over hoe God naar álle mensen kijkt?
+- 🔵 Jona vond het niet leuk dat God de mensen van Ninevé spaarde. Wat leert dit verhaal ons over hoe God naar álle mensen kijkt?
 
 **🙏 Bid voor de vervolgde kerk**
 

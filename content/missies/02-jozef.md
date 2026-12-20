@@ -34,7 +34,7 @@ Op een nacht had de farao, de koning van Egypte, een vreemde droom: magere koeie
 Later kwamen Jozefs broers eten kopen. Ze herkenden hem niet. Maar Jozef vergaf hen en zei: "Jullie wilden iets slechts, maar God heeft er iets goeds van gemaakt."
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 **Lees zelf** in je Bijbel: Genesis 37:1–4, Genesis 37:18–28, Genesis 41:1–7 en Genesis 45:1–8. Verdeel de stukken en lees om de beurt.
 
 Let goed op **getallen**: hoeveel broers, hoeveel zilverstukken, hoeveel koeien.
@@ -50,7 +50,7 @@ Hier staan alle zonen van Jakob. Jozef is degene met de kleurige mantel 🧥. Te
 *Tip: het baby'tje is Benjamin, de jongste. Die telt ook mee!*
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Zoek **Genesis 35:23–26** op. Schrijf de namen van alle zonen van Jakob op, verdeeld over hun moeders:
 
 | Lea | Rachel | Bilha | Zilpa |
@@ -72,7 +72,7 @@ De broers verkochten Jozef voor zilveren muntjes. Tel ze! Tel per groepje: elk g
 **Doe-moment:** Speel het na! Eén kind is Jozef, de anderen zijn de handelaren met hun kamelen. 🐪
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Broeder Hoeksteen schreef dit bericht **achterstevoren**:
 
 {{< code >}}N E K K U T S R E V L I Z / G I T N I W T{{< /code >}}
@@ -94,7 +94,7 @@ De farao droomde van dikke koeien en magere koeien. Tel alleen de **dikke, vroli
 Hoeveel dikke koeien? Dat getal is de code.
 {{% /route %}}
 
-{{% route rood %}}
+{{% route blauw %}}
 Lees **Genesis 41:1–7**. De farao had twee dromen.
 
 Raadsel: tel het aantal **vette koeien** en het aantal **volle aren** bij elkaar op. Deel dat door 2.
@@ -114,7 +114,7 @@ Dat getal is de code. Wat betekende het volgens Jozef (Genesis 41:26)?
 **Praat samen**
 
 - 🟢 Jozef was alleen in de gevangenis. Wie was er toch bij hem?
-- 🔴 Jozef vergaf zijn broers. Waarom is vergeven soms zo moeilijk? Wat helpt jou daarbij?
+- 🔵 Jozef vergaf zijn broers. Waarom is vergeven soms zo moeilijk? Wat helpt jou daarbij?
 
 **🙏 Bid voor de vervolgde kerk**
 

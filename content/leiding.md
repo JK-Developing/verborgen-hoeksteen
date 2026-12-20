@@ -14,7 +14,7 @@ De kinderen spelen dat ze een **geheime huiskerk** zijn in het verzonnen land Ve
 | Tijd | Onderdeel | Wat doe je? |
 |---|---|---|
 | 5 min | Geheim bericht | Lees de brief van Broeder Hoeksteen spannend voor. Doe eventueel het licht wat zachter. |
-| 10 min | Het verhaal | 🟢 De leiding vertelt de vertelversie. 🔴 Kinderen lezen zelf uit de Bijbel. |
+| 10 min | Het verhaal | 🟢 De leiding vertelt de vertelversie. 🔵 Kinderen lezen zelf uit de Bijbel. |
 | 25 min | 3 sloten | Teams lossen de opdrachten op en typen de codes in. |
 | 5 min | De kist | Kistcode invoeren, leertekst lezen, napraten en samen bidden. |
 
@@ -24,14 +24,14 @@ Ben je eerder klaar? Elke missie heeft onderaan een opdracht onder **Tijd over?*
 
 - **Scherm:** per team een tablet of laptop met de missiepagina. De sloten werken in elke moderne browser, ook zonder internet als de pagina eenmaal geladen is.
 - **Zonder scherm?** Druk de missiepagina af (Ctrl+P / Cmd+P). Op papier verdwijnen de knoppen en verschijnt er een invulvak. De leiding controleert dan de codes met de antwoorden hieronder.
-- **Bijbels:** voor de rode route heeft elk team minstens één Bijbel nodig.
+- **Bijbels:** voor de blauwe route heeft elk team minstens één Bijbel nodig.
 - **Papier en potlood** voor elk team, om geheimschrift en tellingen op te schrijven.
 - **Missie 7** speel je in de **kerkzaal**. Controleer vooraf of de zaal vrij is.
 
 ## Teams indelen
 
 - Maak teams van **3 tot 5 kinderen**.
-- Je kunt de jongste kinderen de groene route laten doen en de oudste de rode. Je kunt ook **gemengde teams** maken: beide routes komen op dezelfde code uit. Een oudere kan dan voorlezen en een jongere mag tellen en de code intypen.
+- Je kunt de jongste kinderen de groene route laten doen en de oudste de blauwe. Je kunt ook **gemengde teams** maken: beide routes komen op dezelfde code uit. Een oudere kan dan voorlezen en een jongere mag tellen en de code intypen.
 - Kinderen van 5 en 6 jaar kunnen vaak nog niet lezen. Lees bij de groene route de opdrachten voor en help bij woorden als WORM, PUR en RHODE.
 
 ## Tips
