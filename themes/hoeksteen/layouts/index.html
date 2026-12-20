@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="held">
+  <p class="held-boven">Kinderclub {{ site.Params.kerk }} · {{ site.Params.plaats }}</p>
+  <h1>{{ site.Title }}</h1>
+  <p class="held-onder">{{ site.Params.ondertitel }}</p>
+</section>
+<div class="tekst">
+  {{ .Content }}
+</div>
+<h2 class="sectiekop">Kies je missie</h2>
+<div class="missieraster">
+  {{ range (where site.RegularPages "Section" "missies").ByWeight }}
+    {{ partial "missiekaart.html" . }}
+  {{ end }}
+</div>
+{{ end }}

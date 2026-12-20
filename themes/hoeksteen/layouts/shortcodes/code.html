@@ -1,0 +1,2 @@
+{{- /* Geheimschrift in vakjes: {{< code >}}22 5 5 18{{< /code >}} */ -}}
+<p class="geheimschrift">{{ range split (trim .Inner " \n") " " }}{{ if eq . "/" }}<span class="gs-spatie"></span>{{ else }}<span class="gs-vak">{{ . }}</span>{{ end }}{{ end }}</p>

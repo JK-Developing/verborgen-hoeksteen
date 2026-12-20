@@ -1,0 +1,21 @@
+{{- /* Gebruik: {{% kist antwoord="8403" %}} beloning in markdown {{% /kist %}} */ -}}
+{{- $hashes := slice -}}
+{{- range split (.Get "antwoord") "|" -}}
+  {{- $hashes = $hashes | append (sha256 (lower (trim . " "))) -}}
+{{- end -}}
+{{- $id := printf "kist-%s" .Page.File.ContentBaseName -}}
+<div class="kist slot" data-hashes="{{ delimit $hashes "," }}">
+<p class="slot-kop"><span class="slot-icoon" aria-hidden="true">🧰</span> De geheime kist</p>
+<p class="kist-uitleg">Zet de codes van slot 1, 2 en 3 achter elkaar, zonder spaties.</p>
+<form class="slot-form" autocomplete="off">
+<label for="{{ $id }}">Kistcode</label>
+<input id="{{ $id }}" type="text" autocapitalize="characters" spellcheck="false">
+<button type="submit">Open de kist!</button>
+</form>
+<p class="slot-melding" aria-live="polite"></p>
+<div class="kist-schat" hidden>
+
+{{ .Inner }}
+
+</div>
+</div>

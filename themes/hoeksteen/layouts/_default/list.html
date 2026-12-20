@@ -1,0 +1,9 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="tekst">{{ .Content }}</div>
+<div class="missieraster">
+  {{ range .Pages.ByWeight }}
+    {{ partial "missiekaart.html" . }}
+  {{ end }}
+</div>
+{{ end }}

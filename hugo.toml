@@ -1,0 +1,36 @@
+baseURL = "https://jk-developing.github.io/verborgen-hoeksteen/"
+languageCode = "nl"
+defaultContentLanguage = "nl"
+title = "De Verborgen Hoeksteen"
+theme = "hoeksteen"
+enableEmoji = true
+
+[params]
+  ondertitel = "Bijbelse escape-missies voor de kinderclub"
+  kerk = "De Hoeksteen"
+  kerkVolledig = "Christelijke Gereformeerde Kerk De Hoeksteen"
+  plaats = "Maarssen"
+  kerkUrl = "https://www.dehoeksteen.info"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[[menus.main]]
+  name = "Start"
+  pageRef = "/"
+  weight = 1
+
+[[menus.main]]
+  name = "Missies"
+  pageRef = "/missies"
+  weight = 2
+
+[[menus.main]]
+  name = "De vervolgde kerk"
+  pageRef = "/vervolgde-kerk"
+  weight = 3
+
+[[menus.main]]
+  name = "Voor de leiding"
+  pageRef = "/leiding"
+  weight = 4

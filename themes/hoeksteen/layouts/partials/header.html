@@ -1,0 +1,12 @@
+<header class="kop">
+  <a class="logo" href="{{ "/" | relURL }}">
+    <span class="logo-icoon" aria-hidden="true">🗝️</span>
+    <span class="logo-tekst">{{ site.Title }}</span>
+  </a>
+  <nav class="menu" aria-label="Hoofdmenu">
+    {{ $current := . }}
+    {{ range site.Menus.main }}
+      <a href="{{ .URL }}"{{ if or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }} class="actief" aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{ end }}
+  </nav>
+</header>

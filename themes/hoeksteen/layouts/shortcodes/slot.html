@@ -1,0 +1,16 @@
+{{- /* Gebruik: {{< slot nr="1" antwoord="8" />}}  ·  meerdere goede antwoorden: antwoord="rhode|rode" */ -}}
+{{- $hashes := slice -}}
+{{- range split (.Get "antwoord") "|" -}}
+  {{- $hashes = $hashes | append (sha256 (lower (trim . " "))) -}}
+{{- end -}}
+{{- $id := printf "slot-%s-%s" .Page.File.ContentBaseName (.Get "nr") -}}
+<div class="slot" data-hashes="{{ delimit $hashes "," }}">
+<p class="slot-kop"><span class="slot-icoon" aria-hidden="true">🔒</span> Slot {{ .Get "nr" }}</p>
+<form class="slot-form" autocomplete="off">
+<label for="{{ $id }}">Typ de code</label>
+<input id="{{ $id }}" type="text" inputmode="{{ .Get "invoer" | default "text" }}" autocapitalize="characters" spellcheck="false">
+<button type="submit">Open!</button>
+</form>
+<p class="slot-melding" aria-live="polite"></p>
+<p class="print-vakjes" aria-hidden="true">Code: ________________</p>
+</div>

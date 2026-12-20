@@ -1,0 +1,8 @@
+<a class="missiekaart" href="{{ .RelPermalink }}">
+  <span class="missiekaart-emoji" aria-hidden="true">{{ .Params.emoji }}</span>
+  <span class="missiekaart-nr">Missie {{ .Params.nummer }}</span>
+  <span class="missiekaart-operatie">{{ .Params.operatie }}</span>
+  <span class="missiekaart-titel">{{ .Title }}</span>
+  <span class="missiekaart-bijbel">📖 {{ .Params.bijbel }}</span>
+  <span class="missiekaart-tekst">{{ .Params.samenvatting }}</span>
+</a>
