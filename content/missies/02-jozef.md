@@ -60,7 +60,7 @@ Zoek **Genesis 35:23–26** op. Schrijf de namen van alle zonen van Jakob op, ve
 Hoeveel zonen zijn het samen? *Wist je dat de stammen van Israël naar hen genoemd zijn?*
 {{% /route %}}
 
-{{< slot nr="1" antwoord="12" invoer="numeric" />}}
+{{< slot nr="1" antwoord="12" invoer="numeric" >}}
 
 ## Slot 2: Verkocht! (8 minuten)
 
@@ -80,7 +80,7 @@ Broeder Hoeksteen schreef dit bericht **achterstevoren**:
 Lees het van achter naar voren. Welk getal staat erin? Controleer je antwoord in Genesis 37:28.
 {{% /route %}}
 
-{{< slot nr="2" antwoord="20" invoer="numeric" />}}
+{{< slot nr="2" antwoord="20" invoer="numeric" >}}
 
 ## Slot 3: De droom van de farao (9 minuten)
 
@@ -102,7 +102,7 @@ Raadsel: tel het aantal **vette koeien** en het aantal **volle aren** bij elkaar
 Dat getal is de code. Wat betekende het volgens Jozef (Genesis 41:26)?
 {{% /route %}}
 
-{{< slot nr="3" antwoord="7" invoer="numeric" />}}
+{{< slot nr="3" antwoord="7" invoer="numeric" >}}
 
 ## De kist (5 minuten)
 

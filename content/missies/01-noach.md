@@ -60,7 +60,7 @@ Zoek **Genesis 7:13** op. Schrijf alle mensen op die in de ark gingen.
 Hoeveel mensen zijn het samen? *Extra check:* in 1 Petrus 3:20 staat hetzelfde getal.
 {{% /route %}}
 
-{{< slot nr="1" antwoord="8" invoer="numeric" />}}
+{{< slot nr="1" antwoord="8" invoer="numeric" >}}
 
 ## Slot 2: Hoe lang regende het? (8 minuten)
 
@@ -80,7 +80,7 @@ Broeder Hoeksteen schreef het antwoord in geheimschrift. Elke letter is een geta
 Kraak het woord en schrijf het als getal. Controleer je antwoord in Genesis 7:12.
 {{% /route %}}
 
-{{< slot nr="2" antwoord="40" invoer="numeric" />}}
+{{< slot nr="2" antwoord="40" invoer="numeric" >}}
 
 ## Slot 3: De duif (9 minuten)
 
@@ -107,7 +107,7 @@ Lees **Genesis 8:6–12**. Zet deze gebeurtenissen in de goede volgorde:
 Hoe vaak liet Noach **de duif** uitvliegen? Let op: de raaf telt niet mee! Dat getal is de code.
 {{% /route %}}
 
-{{< slot nr="3" antwoord="3" invoer="numeric" />}}
+{{< slot nr="3" antwoord="3" invoer="numeric" >}}
 
 ## De kist (5 minuten)
 

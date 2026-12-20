@@ -58,7 +58,7 @@ Hoeveel feestmalen gaf Ester voor de koning en Haman, voordat ze vertelde wat Ha
 *Denk na: waarom zou Ester niet meteen bij het eerste feestmaal haar vraag hebben gesteld?*
 {{% /route %}}
 
-{{< slot nr="1" antwoord="2" invoer="numeric" />}}
+{{< slot nr="1" antwoord="2" invoer="numeric" >}}
 
 ## Slot 2: Bidden en vasten (8 minuten)
 
@@ -76,7 +76,7 @@ Mordechai verstopte het antwoord met een truc: **streep elke X door**.
 Wat staat er? Schrijf het als getal. Zoek op in **Ester 4:16** wat er in die dagen moest gebeuren.
 {{% /route %}}
 
-{{< slot nr="2" antwoord="3" invoer="numeric" />}}
+{{< slot nr="2" antwoord="3" invoer="numeric" >}}
 
 ## Slot 3: Het lootje van Haman (9 minuten)
 
@@ -96,7 +96,7 @@ Lees **Ester 3:7** en **Ester 9:24–26**. Hoe heette het lot dat Haman wierp? H
 Typ het woord in het slot. *Weet je ook naar welk feest dit woord vernoemd is?*
 {{% /route %}}
 
-{{< slot nr="3" antwoord="pur|poer" />}}
+{{< slot nr="3" antwoord="pur|poer" >}}
 
 ## De kist (5 minuten)
 

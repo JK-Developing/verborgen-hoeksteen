@@ -62,7 +62,7 @@ Zoek in **Daniël 6** het vers waarin Daniël na de nieuwe wet naar huis gaat (v
 Het laatste antwoord is de code.
 {{% /route %}}
 
-{{< slot nr="1" antwoord="3" invoer="numeric" />}}
+{{< slot nr="1" antwoord="3" invoer="numeric" >}}
 
 ## Slot 2: Hoe lang gold de wet? (8 minuten)
 
@@ -82,7 +82,7 @@ In het oude Babel en Perzië schreven ze geen cijfers zoals wij. Broeder Hoekste
 Reken het om naar een gewoon getal. Controleer het in Daniël 6 (vers 7 of 8).
 {{% /route %}}
 
-{{< slot nr="2" antwoord="30" invoer="numeric" />}}
+{{< slot nr="2" antwoord="30" invoer="numeric" >}}
 
 ## Slot 3: Geen schrammetje (9 minuten)
 
@@ -106,7 +106,7 @@ Lees **Daniël 6:19–24** (of 6:20–25).
 Hoeveel verwondingen had Daniël? Dat getal is de code.
 {{% /route %}}
 
-{{< slot nr="3" antwoord="0|nul|geen" invoer="numeric" />}}
+{{< slot nr="3" antwoord="0|nul|geen" invoer="numeric" >}}
 
 ## De kist (5 minuten)
 

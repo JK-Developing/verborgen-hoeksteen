@@ -60,7 +60,7 @@ Tel alle **hangende lampen** in de kerkzaal. Tel met twee mensen tegelijk, ieder
 *Extra:* lees 1 Koningen 7:49. Hoeveel gouden kandelaars stonden er in de tempel?
 {{% /route %}}
 
-{{< slot nr="1" antwoord="16" invoer="numeric" />}}
+{{< slot nr="1" antwoord="16" invoer="numeric" >}}
 
 ## Slot 2: Alle kleuren (5 minuten)
 
@@ -76,7 +76,7 @@ Onderzoek de **stoelbekleding** in de hele kerkzaal. Hoeveel **verschillende soo
 Kijk ook achterin, bij de zijkanten en voorin. Niet alleen in het midden!
 {{% /route %}}
 
-{{< slot nr="2" antwoord="4" invoer="numeric" />}}
+{{< slot nr="2" antwoord="4" invoer="numeric" >}}
 
 ## Slot 3: De grote stoelentelling (14 minuten)
 
@@ -102,7 +102,7 @@ Hoeveel stoelen zijn er in totaal?
 Kom je er niet uit? Er staat **één stoel** die moeilijk te vinden is. De **dominee** zit er vaak op...
 </details>
 
-{{< slot nr="3" antwoord="157" invoer="numeric" />}}
+{{< slot nr="3" antwoord="157" invoer="numeric" >}}
 
 ## De kist (5 minuten)
 

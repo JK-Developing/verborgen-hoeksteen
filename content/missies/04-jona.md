@@ -58,7 +58,7 @@ Broeder Hoeksteen gebruikte een **verschuifcode**: elke letter is één plek in 
 Wat staat er? Hoe lang zat Jona in de vis? Schrijf het als getal. Controleer het in Jona 1:17 (of 2:1).
 {{% /route %}}
 
-{{< slot nr="1" antwoord="3" invoer="numeric" />}}
+{{< slot nr="1" antwoord="3" invoer="numeric" >}}
 
 ## Slot 2: De boodschap voor Ninevé (8 minuten)
 
@@ -76,7 +76,7 @@ Reken de som uit:
 Zoek daarna **Jona 3:4** op. Klopt jouw getal met wat Jona riep? En wat deden de mensen van Ninevé toen (Jona 3:5)?
 {{% /route %}}
 
-{{< slot nr="2" antwoord="40" invoer="numeric" />}}
+{{< slot nr="2" antwoord="40" invoer="numeric" >}}
 
 ## Slot 3: Wie at de plant op? (9 minuten)
 
@@ -96,7 +96,7 @@ Lees **Jona 4:5–8**. Welk dier stuurde God naar de plant? Hier is het antwoord
 Typ het **woord** in het slot.
 {{% /route %}}
 
-{{< slot nr="3" antwoord="worm" />}}
+{{< slot nr="3" antwoord="worm" >}}
 
 ## De kist (5 minuten)
 

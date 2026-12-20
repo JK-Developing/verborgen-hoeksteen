@@ -58,7 +58,7 @@ Hoeveel soldaten waren er in totaal? Dat getal is de code.
 *Denk na: waarom zou Herodes zoveel soldaten hebben ingezet voor één man?*
 {{% /route %}}
 
-{{< slot nr="1" antwoord="16" invoer="numeric" />}}
+{{< slot nr="1" antwoord="16" invoer="numeric" >}}
 
 ## Slot 2: Vastgeketend (8 minuten)
 
@@ -78,7 +78,7 @@ De cipier heeft dit achterstevoren opgeschreven:
 Wat staat er? Schrijf het getal in het slot. Controleer in **Handelingen 12:6–7**.
 {{% /route %}}
 
-{{< slot nr="2" antwoord="2" invoer="numeric" />}}
+{{< slot nr="2" antwoord="2" invoer="numeric" >}}
 
 ## Slot 3: Wie hoorde Petrus kloppen? (9 minuten)
 
@@ -100,7 +100,7 @@ Lees **Handelingen 12:12–16**.
 De naam van het meisje is de code.
 {{% /route %}}
 
-{{< slot nr="3" antwoord="rhode|rode" />}}
+{{< slot nr="3" antwoord="rhode|rode" >}}
 
 ## De kist (5 minuten)
 

@@ -1,4 +1,4 @@
-{{- /* Gebruik: {{< slot nr="1" antwoord="8" />}}  ·  meerdere goede antwoorden: antwoord="rhode|rode" */ -}}
+{{- /* Gebruik: {{< slot nr="1" antwoord="8" >}}  ·  meerdere goede antwoorden: antwoord="rhode|rode" */ -}}
 {{- $hashes := slice -}}
 {{- range split (.Get "antwoord") "|" -}}
   {{- $hashes = $hashes | append (sha256 (lower (trim . " "))) -}}

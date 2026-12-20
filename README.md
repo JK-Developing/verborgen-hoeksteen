@@ -44,5 +44,5 @@ Maak een nieuw bestand in `content/missies/` (kijk naar een bestaande missie als
 - `{{% route groen %}} ... {{% /route %}}` en `{{% route blauw %}}`: opdracht per leeftijd
 - `{{< plaatje >}}🐑 🐑{{< /plaatje >}}`: grote emoji om te tellen
 - `{{< code >}}22 5 5 18{{< /code >}}`: geheimschrift in vakjes (`/` = spatie)
-- `{{< slot nr="1" antwoord="8" invoer="numeric" />}}`: slot (meerdere antwoorden met `|`)
+- `{{< slot nr="1" antwoord="8" invoer="numeric" >}}`: slot (meerdere antwoorden met `|`)
 - `{{% kist antwoord="8403" %}} schat {{% /kist %}}`: kist die de beloning toont
